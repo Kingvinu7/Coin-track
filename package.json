@@ -1,0 +1,20 @@
+{
+  "name": "crypto-telegram-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot for cryptocurrency prices with forum topics support",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "node bot.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.64.0",
+    "axios": "^1.6.7"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["telegram", "bot", "cryptocurrency", "prices", "cyclic"],
+  "author": "Your Name",
+  "license": "MIT"
+}
